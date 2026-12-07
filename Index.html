@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bustema University - Learn, Lead, Succeed</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6fb;color:#222}
+header{background:#0b2a5b;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header h1{font-size:22px} header h1 span{color:#f9c00f}
+nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:bold;font-size:14px}
+nav a:hover{color:#f9c00f}
+.hero{background:linear-gradient(rgba(11,42,91,.85),rgba(11,42,91,.65)),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200') center/cover;color:#fff;padding:70px 20px;text-align:center}
+.hero h2{font-size:36px;margin-bottom:10px} .hero p{font-size:17px;max-width:650px;margin:0 auto 20px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;border:none;cursor:pointer;font-weight:bold;text-decoration:none}
+.btn-yellow{background:#f9c00f;color:#0b2a5b} .btn-blue{background:#0b2a5b;color:#fff} .btn-white{background:#fff;color:#0b2a5b;border:1px solid #ddd}
+section{padding:40px 18px;max-width:1100px;margin:0 auto}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+h2{color:#0b2a5b;margin-bottom:14px} h3{color:#0b2a5b;margin:10px 0 6px}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:8px}
+.badge{background:#eef3ff;color:#0b2a5b;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
+footer{background:#0b2a5b;color:#fff;text-align:center;padding:20px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{padding:10px 16px;border-radius:20px;border:1px solid #0b2a5b;background:#fff;cursor:pointer;font-weight:bold}
+.tabs button.active{background:#0b2a5b;color:#fff}
+.course{display:none} .course.show{display:block}
+</style>
+</head>
+<body>
+
+<header>
+<h1>BUSTEMA <span>UNIVERSITY</span></h1>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#admissions">Admissions</a><a href="#campus">Campus Life</a><a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+  <img src="dres.jpg" alt="dres.jpg" width="250">
+<h2>Welcome to Bustema University</h2>
+  <img src="fre.jpg" alt="fre.jpg" width="250">
+<p>Learn, Lead and Succeed. A modern campus in Uganda offering quality degrees, diplomas and certificates with practical skills for jobs and business.</p>
+<a class="btn btn-yellow" href="#admissions">Apply Now</a>
+<a class="btn btn-white" href="#courses" style="margin-left:8px">View Courses</a>
+<p style="margin-top:16px;font-size:13px">📍 Kampala, Uganda | 📞 +256 700 000 000 | ✉️ info@bustema.ac.ug</p>
+</div>
+
+<section id="about">
+<h2>About Bustema University</h2>
+<div class="grid">
+<div class="card"><h3>🎓 Our Mission</h3><p>To provide affordable, practical and quality higher education that prepares students for employment, entrepreneurship and leadership.</p></div><OMG src="twa.jpg" alt="twa.jpg" width="180"></OMG>
+<div class="card"><h3>👁️ Our Vision</h3><p>To be the leading university in East Africa for innovation, research and student success.</p></div>
+<div class="card"><h3>⭐ Why Bustema?</h3><p>• Experienced lecturers<br>• Modern computer labs & library<br>• Hostels & sports<br>• Internship & job support<br>• Flexible day, evening & weekend classes</p></div>
+</div>
+<div class="card"><h3>Quick Facts</h3><p>📚 <b>8 Faculties</b> | 🎓 <b>40+ Courses</b> | 👩🏾‍🎓 <b>5,000+ Students</b> | 👨🏾‍🏫 <b>120+ Lecturers</b> | 🏫 <b>Est. 2015</b></p></div>
+</section>
+
+<section id="courses">
+<h2>All Courses at Bustema University</h2>
+<p>Tap a faculty to see its courses. All courses available as Degree, Diploma or Certificate unless stated.</p>
+<div class="tabs">
+<button class="active" onclick="showFaculty('business',this)">Business</button>
+<button onclick="showFaculty('it',this)">ICT & Computing</button>
+<button onclick="showFaculty('education',this)">Education</button>
+<button onclick="showFaculty('health',this)">Health Sciences</button>
+<button onclick="showFaculty('law',this)">Law & Social Sciences</button>
+<button onclick="showFaculty('engineering',this)">Engineering</button>
+<button onclick="showFaculty('agriculture',this)">Agriculture</button>
+<button onclick="showFaculty('arts',this)">Arts & Humanities</button>
+</div>
+
+<div id="business" class="course show"><div class="grid">
+<div class="card"><span class="badge">BUSINESS</span><h3>Bachelor of Business Administration (BBA)</h3><p>3 Years | Day / Evening / Weekend</p><p>Management, Marketing, Finance, HR, Entrepreneurship.</p><button class="btn btn-blue" onclick="applyFor('BBA')">Apply</button></div>
+<div class="card"><span class="badge">BUSINESS</span><h3>Bachelor of Commerce</h3><p>3 Years</p><p>Accounting, Banking, Auditing, Taxation.</p><button class="btn btn-blue" onclick="applyFor('Bachelor of Commerce')">Apply</button></div>
+<div class="card"><span class="badge">BUSINESS</span><h3>Diploma in Business Administration</h3><p>2 Years</p><p>Office management, customer care, business communication.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Business Administration')">Apply</button></div>
+<div class="card"><span class="badge">BUSINESS</span><h3>Certificate in Business Administration</h3><p>1 Year</p><p>Basics of business, record keeping, sales.</p><button class="btn btn-blue" onclick="applyFor('Certificate in Business Administration')">Apply</button></div>
+<div class="card"><span class="badge">BUSINESS</span><h3>Bachelor of Procurement & Logistics</h3><p>3 Years</p><p>Supply chain, stores, procurement law.</p><button class="btn btn-blue" onclick="applyFor('Procurement & Logistics')">Apply</button></div>
+<div class="card"><span class="badge">BUSINESS</span><h3>Bachelor of Human Resource Management</h3><p>3 Years</p><p>Recruitment, labour law, payroll, training.</p><button class="btn btn-blue" onclick="applyFor('Human Resource Management')">Apply</button></div>
+</div></div>
+
+<div id="it" class="course"><div class="grid">
+<div class="card"><span class="badge">ICT</span><h3>Bachelor of Information Technology (BIT)</h3><p>3 Years</p><p>Programming, Databases, Networks, Web & Mobile Apps.</p><button class="btn btn-blue" onclick="applyFor('BIT')">Apply</button></div>
+<div class="card"><span class="badge">ICT</span><h3>Bachelor of Computer Science</h3><p>3 Years</p><p>Software engineering, AI basics, Data Structures.</p><button class="btn btn-blue" onclick="applyFor('Computer Science')">Apply</button></div>
+<div class="card"><span class="badge">ICT</span><h3>Diploma in Information Technology</h3><p>2 Years</p><p>Computer repair, networking, web design.</p><button class="btn btn-blue" onclick="applyFor('Diploma in IT')">Apply</button></div>
+<div class="card"><span class="badge">ICT</span><h3>Certificate in Computer Applications</h3><p>6 Months</p><p>Word, Excel, PowerPoint, Internet, Typing.</p><button class="btn btn-blue" onclick="applyFor('Certificate in Computer Applications')">Apply</button></div>
+<div class="card"><span class="badge">ICT</span><h3>Diploma in Software Engineering</h3><p>2 Years</p><p>Python, JavaScript, HTML, Apps, Databases.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Software Engineering')">Apply</button></div>
+</div></div>
+
+<div id="education" class="course"><div class="grid">
+<div class="card"><span class="badge">EDUCATION</span><h3>Bachelor of Education (Primary / Secondary)</h3><p>3 Years</p><p>Teaching methods, curriculum, classroom management.</p><button class="btn btn-blue" onclick="applyFor('Bachelor of Education')">Apply</button></div>
+<div class="card"><span class="badge">EDUCATION</span><h3>Diploma in Primary Education</h3><p>2 Years</p><p>Child learning, literacy, numeracy.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Primary Education')">Apply</button></div>
+<div class="card"><span class="badge">EDUCATION</span><h3>Diploma in Early Childhood Education</h3><p>2 Years</p><p>Nursery teaching, child care, play learning.</p><button class="btn btn-blue" onclick="applyFor('Early Childhood Education')">Apply</button></div>
+<div class="card"><span class="badge">EDUCATION</span><h3>Certificate in Early Childhood Education</h3><p>1 Year</p><p>Nursery teaching basics.</p><button class="btn btn-blue" onclick="applyFor('Certificate in Early Childhood')">Apply</button></div>
+</div></div>
+
+<div id="health" class="course"><div class="grid">
+<div class="card"><span class="badge">HEALTH</span><h3>Bachelor of Nursing</h3><p>4 Years</p><p>Clinical nursing, midwifery, community health.</p><button class="btn btn-blue" onclick="applyFor('Bachelor of Nursing')">Apply</button></div>
+<div class="card"><span class="badge">HEALTH</span><h3>Diploma in Nursing</h3><p>3 Years</p><p>Patient care, ward practice.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Nursing')">Apply</button></div>
+<div class="card"><span class="badge">HEALTH</span><h3>Diploma in Midwifery</h3><p>3 Years</p><p>Antenatal, delivery, postnatal care.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Midwifery')">Apply</button></div>
+<div class="card"><span class="badge">HEALTH</span><h3>Diploma in Clinical Medicine</h3><p>3 Years</p><p>Diagnosis, treatment, community medicine.</p><button class="btn btn-blue" onclick="applyFor('Clinical Medicine')">Apply</button></div>
+<div class="card"><span class="badge">HEALTH</span><h3>Certificate in Nursing Assistant</h3><p>1 Year</p><p>Basic patient care, first aid.</p><button class="btn btn-blue" onclick="applyFor('Nursing Assistant')">Apply</button></div>
+<div class="card"><span class="badge">HEALTH</span><h3>Bachelor of Public Health</h3><p>3 Years</p><p>Epidemiology, health education, sanitation.</p><button class="btn btn-blue" onclick="applyFor('Public Health')">Apply</button></div>
+</div></div>
+
+<div id="law" class="course"><div class="grid">
+<div class="card"><span class="badge">LAW</span><h3>Bachelor of Laws (LLB)</h3><p>4 Years</p><p>Constitutional, Criminal, Civil, Business Law.</p><button class="btn btn-blue" onclick="applyFor('LLB')">Apply</button></div>
+<div class="card"><span class="badge">LAW</span><h3>Diploma in Law</h3><p>2 Years</p><p>Legal clerk, paralegal, court procedures.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Law')">Apply</button></div>
+<div class="card"><span class="badge">SOCIAL SCIENCES</span><h3>Bachelor of Social Work & Social Administration</h3><p>3 Years</p><p>Community work, counselling, NGO work.</p><button class="btn btn-blue" onclick="applyFor('Social Work')">Apply</button></div>
+<div class="card"><span class="badge">SOCIAL SCIENCES</span><h3>Bachelor of Public Administration</h3><p>3 Years</p><p>Government, policy, local administration.</p><button class="btn btn-blue" onclick="applyFor('Public Administration')">Apply</button></div>
+<div class="card"><span class="badge">SOCIAL SCIENCES</span><h3>Bachelor of Mass Communication / Journalism</h3><p>3 Years</p><p>Radio, TV, reporting, social media.</p><button class="btn btn-blue" onclick="applyFor('Mass Communication')">Apply</button></div>
+</div></div>
+
+<div id="engineering" class="course"><div class="grid">
+<div class="card"><span class="badge">ENGINEERING</span><h3>Bachelor of Civil Engineering</h3><p>4 Years</p><p>Buildings, roads, bridges, surveying.</p><button class="btn btn-blue" onclick="applyFor('Civil Engineering')">Apply</button></div>
+<div class="card"><span class="badge">ENGINEERING</span><h3>Bachelor of Electrical Engineering</h3><p>4 Years</p><p>Power, wiring, electronics.</p><button class="btn btn-blue" onclick="applyFor('Electrical Engineering')">Apply</button></div>
+<div class="card"><span class="badge">ENGINEERING</span><h3>Diploma in Civil Engineering</h3><p>2 Years</p><p>Construction, drawing, measurement.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Civil Engineering')">Apply</button></div>
+<div class="card"><span class="badge">ENGINEERING</span><h3>Diploma in Electrical Engineering</h3><p>2 Years</p><p>Installation, solar, maintenance.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Electrical Engineering')">Apply</button></div>
+<div class="card"><span class="badge">ENGINEERING</span><h3>Certificate in Plumbing / Welding / Motor Vehicle</h3><p>1 Year</p><p>Practical hands-on skills.</p><button class="btn btn-blue" onclick="applyFor('Certificate in Engineering Skills')">Apply</button></div>
+</div></div>
+
+<div id="agriculture" class="course"><div class="grid">
+<div class="card"><span class="badge">AGRICULTURE</span><h3>Bachelor of Agriculture</h3><p>3 Years</p><p>Crop, animal, agribusiness, soil science.</p><button class="btn btn-blue" onclick="applyFor('Agriculture')">Apply</button></div>
+<div class="card"><span class="badge">AGRICULTURE</span><h3>Diploma in Agriculture</h3><p>2 Years</p><p>Farming, poultry, fish farming.</p><button class="btn btn-blue" onclick="applyFor('Diploma in Agriculture')">Apply</button></div>
+<div class="card"><span class="badge">AGRICULTURE</span><h3>Certificate in Agriculture</h3><p>1 Year</p><p>Modern farming methods.</p><button class="btn btn-blue" onclick="applyFor('Certificate in Agriculture')">Apply</button></div>
+</div></div>
+
+<div id="arts" class="course"><div class="grid">
+<div class="card"><span class="badge">ARTS</span><h3>Bachelor of Arts in Development Studies</h3><p>3 Years</p><p>Community development, NGOs, research.</p><button class="btn btn-blue" onclick="applyFor('Development Studies')">Apply</button></div>
+<div class="card"><span class="badge">ARTS</span><h3>Bachelor of Arts in English / Literature</h3><p>3 Years</p><p>Writing, literature, communication.</p><button class="btn btn-blue" onclick="applyFor('English / Literature')">Apply</button></div>
+<div class="card"><span class="badge">ARTS</span><h3>Diploma in Art & Design / Fashion</h3><p>2 Years</p><p>Drawing, tailoring, graphic design.</p><button class="btn btn-blue" onclick="applyFor('Art & Design')">Apply</button></div>
+<div class="card"><span class="badge">ARTS</span><h3>Certificate in Tourism & Hospitality</h3><p>1 Year</p><p>Hotel, catering, tour guiding.</p><button class="btn btn-blue" onclick="applyFor('Tourism & Hospitality')">Apply</button></div>
+<div class="card"><span class="badge">ARTS</span><h3>Diploma in Hotel Management & Catering</h3><p>2 Years</p><p>Cooking, front office, housekeeping.</p><button class="btn btn-blue" onclick="applyFor('Hotel Management')">Apply</button></div>
+</div></div>
+</section>
+
+<section id="admissions">
+<h2>Admissions - Apply Now</h2>
+<div class="card">
+<p><b>Requirements:</b> O-Level (UCE) with at least 5 passes for Certificate/Diploma. A-Level (UACE) with at least 2 principal passes for Degree. Or equivalent.</p>
+<p><b>Intakes:</b> January, May, September | <b>Application Fee:</b> 50,000 UGX</p>
+<form onsubmit="submitApplication(event)">
+<input id="appName" placeholder="Full Name" required>
+<input id="appPhone" placeholder="Phone / WhatsApp" required>
+<input id="appEmail" placeholder="Email" type="email">
+<select id="appCourse"><option>BBA</option><option>BIT</option><option>Computer Science</option><option>Nursing</option><option>LLB</option><option>Education</option><option>Other - Write in message</option></select>
+<select id="appLevel"><option>Degree</option><option>Diploma</option><option>Certificate</option></select>
+<textarea id="appMsg" placeholder="Message / Previous School"></textarea>
+<button class="btn btn-yellow" type="submit">Submit Application</button>
+</form>
+<p id="appResult"></p>
+</div>
+</section>
+
+<section id="campus">
+<h2>Campus Life</h2>
+<div class="grid">
+<div class="card"><h3>🏠 Hostels</h3><p>Safe hostels for boys and girls, near campus, with water, power, security.
+<img src="kuy.jpg" alt="kuy.jpg" width="250">
+</p></div>
+<div class="card"><h3>⚽ Sports</h3><p>Football, netball, basketball, volleyball, athletics. Inter-university games.
+<img src="asf.jpg" alt="asf.jpg" width="250">
+</p></div>
+<div class="card"><h3>📚 Library & Labs</h3><p>Free WiFi, computer lab, e-library, study rooms open till late.
+<img src="gas.jpg" alt="gas.jpg" width="250">
+</p></div>
+<div class="card"><h3>🎉 Clubs</h3><p>Debate, Rotaract, Music, Drama, Entrepreneurship, ICT Club.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="card">
+<p>📍 Plot 12, Mbale Road, Mbale, Uganda<br>📞 +256 700 000 000 / +256 772 000 000<br>✉️ info@bustema.ac.ug | admissions@bustema.ac.ug<br>🕒 Mon - Fri: 8am - 5pm, Sat: 9am - 1pm</p>
+</div>
+<div class="card">
+<h3>Admin Dashboard</h3>
+
+<div id="adminAuthWrap">
+  <h3>Staff Login</h3>
+  <p id="adminAuthMsg">Log in to view applications.</p>
+  <input type="email" id="adminLoginEmail" placeholder="Staff email">
+  <input type="password" id="adminLoginPass" placeholder="Password">
+  <button class="btn btn-blue" onclick="loginStaff()">Log In</button>
+  <p id="adminLoginError" style="color:red"></p>
+  <div id="adminSetupWrap" style="display:none; margin-top:15px; border-top:1px solid #ddd; padding-top:10px;">
+    <h4>Create First Admin Account</h4>
+    <input type="email" id="adminSetupEmail" placeholder="New admin email">
+    <input type="password" id="adminSetupPass" placeholder="New password (8+ chars)">
+    <button class="btn btn-yellow" onclick="createFirstAdmin()">Create Admin</button>
+  </div>
+</div>
+
+<div id="adminContent" style="display:none">
+  <button class="btn btn-white" onclick="logoutStaff()" style="float:right">Log Out</button>
+  <h3>1. Applications Received</h3>
+  <div id="adminApps"></div>
+  <h3>2. Manage</h3>
+  <p>Total Applications: <b id="totalApps">0</b></p>
+  <br><button class="btn btn-white" onclick="clearApps()">Clear All Applications</button>
+</div>
+
+</div>
+</section>
+
+<footer><p>© 2026 Bustema University | Learn, Lead, Succeed</p></footer>
+
+<script>
+let apps = JSON.parse(localStorage.getItem("bustema_apps") || "[]");
+
+function showFaculty(faculty, btn){
+  document.querySelectorAll('.course').forEach(c => c.classList.remove('show'));
+  document.getElementById(faculty).classList.add('show');
+  document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+}
+
+async function hashPass(password) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(password));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function getStaff() {
+  return JSON.parse(localStorage.getItem('staffAccounts') || '[]');
+}
+function showAdmin() {
+  document.getElementById('adminAuthWrap').style.display = 'none';
+  document.getElementById('adminContent').style.display = 'block';
+  renderApplications();
+}
+function renderApplications(){
+  let html = apps.length===0 ? "<p>No applications yet.</p>" : "";
+  apps.forEach((a,i)=>{ html += `<div style="border:1px solid #eee;padding:10px;margin:6px 0;border-radius:8px"><b>${i+1}. ${a.name}</b> - ${a.course} (${a.level})<br>📞 ${a.phone} | ✉️ ${a.email}<br>${a.msg}<br><small>${a.date}</small></div>`; });
+  document.getElementById("adminApps").innerHTML = html;
+  document.getElementById("totalApps").innerText = apps.length;
+}
+function checkAdminOnLoad() {
+  const staff = getStaff();
+  if (staff.length === 0) {
+    document.getElementById('adminAuthMsg').textContent = 'No admin yet. Create the first admin account below.';
+    document.getElementById('adminSetupWrap').style.display = 'block';
+  }
+  if (sessionStorage.getItem('isStaffLoggedIn') === 'yes') {
+    showAdmin();
+  }
+}
+async function createFirstAdmin() {
+  const email = document.getElementById('adminSetupEmail').value.trim().toLowerCase();
+  const pass = document.getElementById('adminSetupPass').value;
+  if (!email || pass.length < 8) { alert('Enter a valid email and a password of 8+ characters'); return; }
+  if (getStaff().length > 0) { alert('Admin already exists. Please log in.'); return; }
+  const hash = await hashPass(pass);
+  localStorage.setItem('staffAccounts', JSON.stringify([{ email, hash }]));
+  alert('Admin created. Now log in.');
+  location.reload();
+}
+async function loginStaff() {
+  const email = document.getElementById('adminLoginEmail').value.trim().toLowerCase();
+  const pass = document.getElementById('adminLoginPass').value;
+  const hash = await hashPass(pass);
+  const found = getStaff().find(u => u.email === email && u.hash === hash);
+  if (!found) { document.getElementById('adminLoginError').textContent = 'Wrong email or password'; return; }
+  sessionStorage.setItem('isStaffLoggedIn', 'yes');
+  showAdmin();
+}
+function logoutStaff() {
+  sessionStorage.removeItem('isStaffLoggedIn');
+  location.reload();
+}
+function applyFor(course){
+  document.getElementById('appCourse').value = course;
+  document.getElementById('admissions').scrollIntoView({behavior:'smooth'});
+}
+function submitApplication(e){
+  e.preventDefault();
+  let a = {name:document.getElementById('appName').value, phone:document.getElementById('appPhone').value, email:document.getElementById('appEmail').value, course:document.getElementById('appCourse').value, level:document.getElementById('appLevel').value, msg:document.getElementById('appMsg').value, date:new Date().toLocaleString()};
+  apps.push(a); localStorage.setItem("bustema_apps", JSON.stringify(apps));
+  document.getElementById('appResult').innerHTML = "✅ Application received, " + a.name + " for " + a.course + ". We will call you on " + a.phone;
+  e.target.reset();
+}
+function clearApps(){ if(confirm("Clear all?")){ apps=[]; localStorage.removeItem("bustema_apps"); renderApplications(); } }
+
+checkAdminOnLoad();
+</script>
+</body>
+</html>
